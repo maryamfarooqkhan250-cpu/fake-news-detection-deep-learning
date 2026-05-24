@@ -1,0 +1,32 @@
+# ═══════════════════════════════════════════
+# Fake News Prediction — Requirements
+# Install: pip install -r requirements.txt
+# ═══════════════════════════════════════════
+
+# Core
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+
+# Deep Learning
+tensorflow>=2.13         # or tensorflow-cpu for CPU-only
+transformers>=4.35       # for BERT
+datasets>=2.15           # HuggingFace datasets
+
+# NLP
+nltk>=3.8
+
+# Web App
+flask>=3.0
+
+# Visualisation
+matplotlib>=3.8
+seaborn>=0.13
+
+# Data ingestion
+requests>=2.31
+kaggle>=1.6              # optional: for dataset download
+
+# Jupyter
+notebook>=7.0
+ipywidgets>=8.0
